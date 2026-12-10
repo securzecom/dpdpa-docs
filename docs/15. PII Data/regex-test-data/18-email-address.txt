@@ -1,0 +1,7 @@
+# Email address (PII)
+# SHOULD MATCH
+rahul.sharma@example.com
+a.b+c@sub.domain.co.in
+# SHOULD NOT MATCH
+rahul.sharma@
+not-an-email

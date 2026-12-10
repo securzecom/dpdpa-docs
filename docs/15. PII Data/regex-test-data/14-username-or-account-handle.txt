@@ -1,0 +1,8 @@
+# Username or account handle (PII)
+# SHOULD MATCH
+rahul_kumar99
+@anita.dev
+user.name+tag
+# SHOULD NOT MATCH
+@
+has space

@@ -1,0 +1,7 @@
+# Medical diagnosis or allergy (SPII)
+# SHOULD MATCH
+"diagnosis": "Type 2 Diabetes Mellitus"
+'diagnosis': 'Penicillin allergy'
+# SHOULD NOT MATCH
+"diagnosis": ""
+"condition": "Asthma"

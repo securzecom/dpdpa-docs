@@ -1,0 +1,8 @@
+# Aadhaar document (SPII)
+# SHOULD MATCH
+UIDAI - Unique Identification Authority of India
+आधार
+aadhaar card
+# SHOULD NOT MATCH
+Income Tax Department of India
+aadhaar number

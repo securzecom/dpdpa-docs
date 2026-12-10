@@ -1,0 +1,10 @@
+# Name linked to Aadhaar (PII)
+# SHOULD MATCH
+Rahul Kumar Sharma
+ANITA DEVI
+rahul kumar
+Rahul
+राहुल कुमार
+# SHOULD NOT MATCH
+A
+Rahul 123

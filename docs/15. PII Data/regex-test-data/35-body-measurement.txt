@@ -1,0 +1,9 @@
+# Body measurement (SPII)
+# SHOULD MATCH
+70 kg
+150 lbs
+68.5 kilograms
+172cm
+1.72 m
+# SHOULD NOT MATCH
+70

@@ -1,0 +1,7 @@
+# City or region (PII)
+# SHOULD MATCH
+"address_city": "Bengaluru"
+'address_state': 'Karnataka'
+# SHOULD NOT MATCH
+"city": "Bengaluru"
+"address_city": ""

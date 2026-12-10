@@ -1,0 +1,7 @@
+# Personal message content (PII)
+# SHOULD MATCH
+"message_content": "Hi, please call me back regarding the appointment."
+'email_body': 'Meeting rescheduled to Friday.'
+# SHOULD NOT MATCH
+"message_content": ""
+"text": "hello"

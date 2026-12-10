@@ -1,0 +1,374 @@
+# Regex test data - synthetic values only.
+# Combined file; prefer per-item files to avoid cross-section matches.
+#
+# ---- Aadhaar number (SPII) - SHOULD MATCH ----
+2345 6789 0123
+987654321012
+# ---- Aadhaar number (SPII) - SHOULD NOT MATCH ----
+123456789012
+12345 67890
+
+# ---- Name linked to Aadhaar (PII) - SHOULD MATCH ----
+Rahul Kumar Sharma
+ANITA DEVI
+rahul kumar
+Rahul
+राहुल कुमार
+# ---- Name linked to Aadhaar (PII) - SHOULD NOT MATCH ----
+A
+Rahul 123
+
+# ---- Address linked to Aadhaar (PII) - SHOULD MATCH ----
+S/O Rajesh Kumar, 221B MG Road, Bengaluru 560001
+# ---- Address linked to Aadhaar (PII) - SHOULD NOT MATCH ----
+MG Road Bengaluru
+Flat 12A Indiranagar
+
+# ---- Mobile number linked to Aadhaar (PII) - SHOULD MATCH ----
++91 98765 43210
+9876543210
+# ---- Mobile number linked to Aadhaar (PII) - SHOULD NOT MATCH ----
+12345 67890
++1 202 555 0143
+
+# ---- Aadhaar photograph (PII) - SHOULD MATCH ----
+data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEASABIAAD
+data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAA
+data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==
+# ---- Aadhaar photograph (PII) - SHOULD NOT MATCH ----
+data:image/jpeg;base64,SHORT
+
+# ---- Aadhaar QR payload (SPII) - SHOULD MATCH ----
+<PrintLetterBarcodeData uid="234567890123" name="Rahul Kumar"/>
+# ---- Aadhaar QR payload (SPII) - SHOULD NOT MATCH ----
+<PrintLetterBarcodeData name="Rahul Kumar"/>
+
+# ---- Aadhaar document (SPII) - SHOULD MATCH ----
+UIDAI - Unique Identification Authority of India
+आधार
+aadhaar card
+# ---- Aadhaar document (SPII) - SHOULD NOT MATCH ----
+Income Tax Department of India
+aadhaar number
+
+# ---- PAN number (SPII) - SHOULD MATCH ----
+ABCPD1234E
+zzzpq9876z
+# ---- PAN number (SPII) - SHOULD NOT MATCH ----
+ABCD1234E
+ABCPD12345
+
+# ---- ABHA address (SPII) - SHOULD MATCH ----
+rahul.kumar@abdm
+anita_dev@abdm
+# ---- ABHA address (SPII) - SHOULD NOT MATCH ----
+rahul.kumar@abdmx
+rahul.kumar@gmail.com
+
+# ---- Full name (PII) - SHOULD MATCH ----
+Anita Devi Sharma
+RAHUL KUMAR
+rahul kumar
+Rahul
+राहुल कुमार
+# ---- Full name (PII) - SHOULD NOT MATCH ----
+A
+Rahul 123
+
+# ---- Given name (PII) - SHOULD MATCH ----
+Rahul
+anita
+# ---- Given name (PII) - SHOULD NOT MATCH ----
+R
+Rahul Kumar
+
+# ---- Family name (PII) - SHOULD MATCH ----
+Sharma
+devi
+# ---- Family name (PII) - SHOULD NOT MATCH ----
+S
+Sharma Ji
+
+# ---- Parent or nominee name (PII) - SHOULD MATCH ----
+Suresh Kumar Verma
+LAKSHMI DEVI
+suresh kumar
+Suresh
+सुरेश कुमार
+# ---- Parent or nominee name (PII) - SHOULD NOT MATCH ----
+A
+123
+
+# ---- Username or account handle (PII) - SHOULD MATCH ----
+rahul_kumar99
+@anita.dev
+user.name+tag
+# ---- Username or account handle (PII) - SHOULD NOT MATCH ----
+@
+has space
+
+# ---- Date of birth (PII) - SHOULD MATCH ----
+15/08/1990
+1990-08-15
+15 Aug 1990
+# ---- Date of birth (PII) - SHOULD NOT MATCH ----
+1990
+13-13-1990
+
+# ---- Gender (PII) - SHOULD MATCH ----
+Female
+Male
+Non-binary
+Trans Woman
+# ---- Gender (PII) - SHOULD NOT MATCH ----
+Male-ish
+gender
+
+# ---- Person photograph (PII) - SHOULD MATCH ----
+data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAA
+# ---- Person photograph (PII) - SHOULD NOT MATCH ----
+data:image/png;base64,SHORT
+
+# ---- Email address (PII) - SHOULD MATCH ----
+rahul.sharma@example.com
+a.b+c@sub.domain.co.in
+# ---- Email address (PII) - SHOULD NOT MATCH ----
+rahul.sharma@
+not-an-email
+
+# ---- Mobile or telephone number (PII) - SHOULD MATCH ----
++91-9123456789
+9876543210
+# ---- Mobile or telephone number (PII) - SHOULD NOT MATCH ----
+91234
++1 202 555 0143
+
+# ---- Street or full postal address (PII) - SHOULD MATCH ----
+Flat 12A, 4th Cross, Indiranagar
+221B MG Road
+# ---- Street or full postal address (PII) - SHOULD NOT MATCH ----
+Near the market
+Bengaluru
+
+# ---- Postal code (PII) - SHOULD MATCH ----
+560001
+110 001
+# ---- Postal code (PII) - SHOULD NOT MATCH ----
+5600 01
+1234
+
+# ---- City or region (PII) - SHOULD MATCH ----
+"address_city": "Bengaluru"
+'address_state': 'Karnataka'
+# ---- City or region (PII) - SHOULD NOT MATCH ----
+"city": "Bengaluru"
+"address_city": ""
+
+# ---- Payment card number (SPII) - SHOULD MATCH ----
+4111 1111 1111 1111
+5500000000000004
+# ---- Payment card number (SPII) - SHOULD NOT MATCH ----
+1234
+4111-1111-1111
+
+# ---- Card security code (SPII) - SHOULD MATCH ----
+123
+1234
+# ---- Card security code (SPII) - SHOULD NOT MATCH ----
+12
+12345
+
+# ---- Bank account number (SPII) - SHOULD MATCH ----
+123456789012
+123456789
+# ---- Bank account number (SPII) - SHOULD NOT MATCH ----
+12345678
+1234567890123456789
+
+# ---- Bank account holder name (PII) - SHOULD MATCH ----
+Rahul Kumar Sharma
+ANITA DEVI
+rahul kumar
+Rahul
+# ---- Bank account holder name (PII) - SHOULD NOT MATCH ----
+A
+Rahul 123
+
+# ---- UPI payment address (SPII) - SHOULD MATCH ----
+rahulsharma@oksbi
+9876543210@ybl
+# ---- UPI payment address (SPII) - SHOULD NOT MATCH ----
+rahul@x
+rahulsharma
+
+# ---- Transaction reference (PII) - SHOULD MATCH ----
+TXN1234567890
+order-20260401-001
+UTR987654321
+UPI123456789
+# ---- Transaction reference (PII) - SHOULD NOT MATCH ----
+hello world
+TXN123
+
+# ---- Income or salary amount (SPII) - SHOULD MATCH ----
+Rs. 12,50,000
+12.5 LPA
+INR 85000
+$120,000
+€50,000
+# ---- Income or salary amount (SPII) - SHOULD NOT MATCH ----
+Rs.
+abc 1000
+
+# ---- Child email address (PII) - SHOULD MATCH ----
+child.name@school.example.com
+# ---- Child email address (PII) - SHOULD NOT MATCH ----
+child.name@
+child name
+
+# ---- Child date of birth (PII) - SHOULD MATCH ----
+2015-05-21
+21/05/2015
+# ---- Child date of birth (PII) - SHOULD NOT MATCH ----
+2015-13-40
+2015
+
+# ---- Blood glucose result (SPII) - SHOULD MATCH ----
+110 mg/dL
+5.6 mmol/L
+# ---- Blood glucose result (SPII) - SHOULD NOT MATCH ----
+110 mg
+5.6
+
+# ---- Blood pressure result (SPII) - SHOULD MATCH ----
+120/80 mmHg
+130/85
+120-80
+# ---- Blood pressure result (SPII) - SHOULD NOT MATCH ----
+50/80
+120
+
+# ---- Heart rate result (SPII) - SHOULD MATCH ----
+72 bpm
+68 beats/min
+110 bpm
+72 beats per minute
+# ---- Heart rate result (SPII) - SHOULD NOT MATCH ----
+500 bpm
+72
+
+# ---- Body measurement (SPII) - SHOULD MATCH ----
+70 kg
+150 lbs
+68.5 kilograms
+172cm
+1.72 m
+# ---- Body measurement (SPII) - SHOULD NOT MATCH ----
+70
+
+# ---- Medical diagnosis or allergy (SPII) - SHOULD MATCH ----
+"diagnosis": "Type 2 Diabetes Mellitus"
+'diagnosis': 'Penicillin allergy'
+# ---- Medical diagnosis or allergy (SPII) - SHOULD NOT MATCH ----
+"diagnosis": ""
+"condition": "Asthma"
+
+# ---- Prescription or medication (SPII) - SHOULD MATCH ----
+500 mg
+10 ml
+2.5 mcg
+# ---- Prescription or medication (SPII) - SHOULD NOT MATCH ----
+5000
+mg
+
+# ---- Sleep result (SPII) - SHOULD MATCH ----
+7h 30m
+07:30:00
+8 hours
+# ---- Sleep result (SPII) - SHOULD NOT MATCH ----
+7
+abc
+
+# ---- Latitude (PII) - SHOULD MATCH ----
+12.9715987
+28.7040600
+-33.8688000
+12°58'12"N
+# ---- Latitude (PII) - SHOULD NOT MATCH ----
+91.0000
+12.97
+
+# ---- Longitude (PII) - SHOULD MATCH ----
+77.5945660
+77.1024930
+-118.2436800
+77°35'40"E
+# ---- Longitude (PII) - SHOULD NOT MATCH ----
+181.0000
+77.59
+
+# ---- Pickup or drop-off location (PII) - SHOULD MATCH ----
+12.9715987, 77.5945660
+28.7040600; 77.1024930
+# ---- Pickup or drop-off location (PII) - SHOULD NOT MATCH ----
+12.9715987
+77.5945660
+
+# ---- Trip identifier (PII) - SHOULD MATCH ----
+550e8400-e29b-41d4-a716-446655440000
+# ---- Trip identifier (PII) - SHOULD NOT MATCH ----
+550e8400e29b41d4a716446655440000
+not-a-uuid
+
+# ---- Vehicle registration number (PII) - SHOULD MATCH ----
+KA 01 AB 1234
+22BH1234AA
+# ---- Vehicle registration number (PII) - SHOULD NOT MATCH ----
+KA01AB123
+ABCD 01 AB 1234
+
+# ---- User or customer ID (PII) - SHOULD MATCH ----
+550e8400-e29b-41d4-a716-446655440000
+12345
+# ---- User or customer ID (PII) - SHOULD NOT MATCH ----
+abc
+not-a-uuid
+
+# ---- Device ID (PII) - SHOULD MATCH ----
+550e8400-e29b-41d4-a716-446655440000
+123e4567-e89b-12d3-a456-426614174000
+a1b2c3d4e5f60718
+# ---- Device ID (PII) - SHOULD NOT MATCH ----
+not-a-uuid
+abc123def
+
+# ---- IP address (PII) - SHOULD MATCH ----
+192.168.1.10
+10.0.0.5
+2001:db8::1
+fe80::1
+# ---- IP address (PII) - SHOULD NOT MATCH ----
+256.1.1.1
+10.0.0
+
+# ---- Order or booking ID (PII) - SHOULD MATCH ----
+550e8400-e29b-41d4-a716-446655440000
+ORD-12345
+# ---- Order or booking ID (PII) - SHOULD NOT MATCH ----
+not-a-uuid
+hello world
+
+# ---- Personal message content (PII) - SHOULD MATCH ----
+"message_content": "Hi, please call me back regarding the appointment."
+'email_body': 'Meeting rescheduled to Friday.'
+# ---- Personal message content (PII) - SHOULD NOT MATCH ----
+"message_content": ""
+"text": "hello"
+
+# ---- Personal search query (PII) - SHOULD MATCH ----
+"search_query": "best cardiologist near me"
+'searchQuery': 'cheap flights to goa'
+# ---- Personal search query (PII) - SHOULD NOT MATCH ----
+"search_query": ""
+"q": "hello"
+

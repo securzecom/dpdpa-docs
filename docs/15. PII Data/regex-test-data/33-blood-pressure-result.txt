@@ -1,0 +1,8 @@
+# Blood pressure result (SPII)
+# SHOULD MATCH
+120/80 mmHg
+130/85
+120-80
+# SHOULD NOT MATCH
+50/80
+120

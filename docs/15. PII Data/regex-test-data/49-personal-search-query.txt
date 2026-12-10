@@ -1,0 +1,7 @@
+# Personal search query (PII)
+# SHOULD MATCH
+"search_query": "best cardiologist near me"
+'searchQuery': 'cheap flights to goa'
+# SHOULD NOT MATCH
+"search_query": ""
+"q": "hello"

@@ -1,0 +1,8 @@
+# Sleep result (SPII)
+# SHOULD MATCH
+7h 30m
+07:30:00
+8 hours
+# SHOULD NOT MATCH
+7
+abc

@@ -1,0 +1,7 @@
+# Blood glucose result (SPII)
+# SHOULD MATCH
+110 mg/dL
+5.6 mmol/L
+# SHOULD NOT MATCH
+110 mg
+5.6

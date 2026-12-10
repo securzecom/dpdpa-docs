@@ -1,0 +1,7 @@
+# Order or booking ID (PII)
+# SHOULD MATCH
+550e8400-e29b-41d4-a716-446655440000
+ORD-12345
+# SHOULD NOT MATCH
+not-a-uuid
+hello world

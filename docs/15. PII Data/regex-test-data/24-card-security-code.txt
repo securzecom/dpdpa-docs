@@ -1,0 +1,7 @@
+# Card security code (SPII)
+# SHOULD MATCH
+123
+1234
+# SHOULD NOT MATCH
+12
+12345

@@ -1,0 +1,10 @@
+# Income or salary amount (SPII)
+# SHOULD MATCH
+Rs. 12,50,000
+12.5 LPA
+INR 85000
+$120,000
+€50,000
+# SHOULD NOT MATCH
+Rs.
+abc 1000

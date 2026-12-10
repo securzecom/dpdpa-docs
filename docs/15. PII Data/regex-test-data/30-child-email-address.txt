@@ -1,0 +1,6 @@
+# Child email address (PII)
+# SHOULD MATCH
+child.name@school.example.com
+# SHOULD NOT MATCH
+child.name@
+child name

@@ -1,0 +1,7 @@
+# ABHA address (SPII)
+# SHOULD MATCH
+rahul.kumar@abdm
+anita_dev@abdm
+# SHOULD NOT MATCH
+rahul.kumar@abdmx
+rahul.kumar@gmail.com

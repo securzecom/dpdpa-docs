@@ -1,0 +1,5 @@
+# Aadhaar QR payload (SPII)
+# SHOULD MATCH
+<PrintLetterBarcodeData uid="234567890123" name="Rahul Kumar"/>
+# SHOULD NOT MATCH
+<PrintLetterBarcodeData name="Rahul Kumar"/>

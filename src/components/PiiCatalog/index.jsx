@@ -68,7 +68,7 @@ export default function PiiCatalog() {
         <p className={styles.resultCount} role="status" aria-live="polite">
           Showing {results.length} of {catalog.length} data items
         </p>
-        <span>{totalSpellings} exact PDF field spellings in the catalog</span>
+        <span>{totalSpellings} exact field spellings in the catalog</span>
       </div>
 
       {results.length === 0 ? (
@@ -94,7 +94,6 @@ export default function PiiCatalog() {
               <p className={styles.description}>{entry.description}</p>
 
               <div className={styles.detail}>
-                <h3>Exact PDF field spellings ({entry.aliases.length})</h3>
                 <div className={styles.aliases}>
                   {entry.aliases.map((alias) => <code key={alias}>{alias}</code>)}
                 </div>

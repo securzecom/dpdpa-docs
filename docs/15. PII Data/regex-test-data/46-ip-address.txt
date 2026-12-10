@@ -1,0 +1,9 @@
+# IP address (PII)
+# SHOULD MATCH
+192.168.1.10
+10.0.0.5
+2001:db8::1
+fe80::1
+# SHOULD NOT MATCH
+256.1.1.1
+10.0.0

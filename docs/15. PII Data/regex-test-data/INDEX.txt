@@ -1,0 +1,53 @@
+# Regex test data index
+# One file per PII data item so each pattern can be tested in isolation.
+# Each file: lines under SHOULD MATCH must be returned; lines under SHOULD NOT MATCH must not.
+
+01  Aadhaar number  -> regex-test-data/01-aadhaar-number.txt
+02  Name linked to Aadhaar  -> regex-test-data/02-name-linked-to-aadhaar.txt
+03  Address linked to Aadhaar  -> regex-test-data/03-address-linked-to-aadhaar.txt
+04  Mobile number linked to Aadhaar  -> regex-test-data/04-mobile-number-linked-to-aadhaar.txt
+05  Aadhaar photograph  -> regex-test-data/05-aadhaar-photograph.txt
+06  Aadhaar QR payload  -> regex-test-data/06-aadhaar-qr-payload.txt
+07  Aadhaar document  -> regex-test-data/07-aadhaar-document.txt
+08  PAN number  -> regex-test-data/08-pan-number.txt
+09  ABHA address  -> regex-test-data/09-abha-address.txt
+10  Full name  -> regex-test-data/10-full-name.txt
+11  Given name  -> regex-test-data/11-given-name.txt
+12  Family name  -> regex-test-data/12-family-name.txt
+13  Parent or nominee name  -> regex-test-data/13-parent-or-nominee-name.txt
+14  Username or account handle  -> regex-test-data/14-username-or-account-handle.txt
+15  Date of birth  -> regex-test-data/15-date-of-birth.txt
+16  Gender  -> regex-test-data/16-gender.txt
+17  Person photograph  -> regex-test-data/17-person-photograph.txt
+18  Email address  -> regex-test-data/18-email-address.txt
+19  Mobile or telephone number  -> regex-test-data/19-mobile-or-telephone-number.txt
+20  Street or full postal address  -> regex-test-data/20-street-or-full-postal-address.txt
+21  Postal code  -> regex-test-data/21-postal-code.txt
+22  City or region  -> regex-test-data/22-city-or-region.txt
+23  Payment card number  -> regex-test-data/23-payment-card-number.txt
+24  Card security code  -> regex-test-data/24-card-security-code.txt
+25  Bank account number  -> regex-test-data/25-bank-account-number.txt
+26  Bank account holder name  -> regex-test-data/26-bank-account-holder-name.txt
+27  UPI payment address  -> regex-test-data/27-upi-payment-address.txt
+28  Transaction reference  -> regex-test-data/28-transaction-reference.txt
+29  Income or salary amount  -> regex-test-data/29-income-or-salary-amount.txt
+30  Child email address  -> regex-test-data/30-child-email-address.txt
+31  Child date of birth  -> regex-test-data/31-child-date-of-birth.txt
+32  Blood glucose result  -> regex-test-data/32-blood-glucose-result.txt
+33  Blood pressure result  -> regex-test-data/33-blood-pressure-result.txt
+34  Heart rate result  -> regex-test-data/34-heart-rate-result.txt
+35  Body measurement  -> regex-test-data/35-body-measurement.txt
+36  Medical diagnosis or allergy  -> regex-test-data/36-medical-diagnosis-or-allergy.txt
+37  Prescription or medication  -> regex-test-data/37-prescription-or-medication.txt
+38  Sleep result  -> regex-test-data/38-sleep-result.txt
+39  Latitude  -> regex-test-data/39-latitude.txt
+40  Longitude  -> regex-test-data/40-longitude.txt
+41  Pickup or drop-off location  -> regex-test-data/41-pickup-or-drop-off-location.txt
+42  Trip identifier  -> regex-test-data/42-trip-identifier.txt
+43  Vehicle registration number  -> regex-test-data/43-vehicle-registration-number.txt
+44  User or customer ID  -> regex-test-data/44-user-or-customer-id.txt
+45  Device ID  -> regex-test-data/45-device-id.txt
+46  IP address  -> regex-test-data/46-ip-address.txt
+47  Order or booking ID  -> regex-test-data/47-order-or-booking-id.txt
+48  Personal message content  -> regex-test-data/48-personal-message-content.txt
+49  Personal search query  -> regex-test-data/49-personal-search-query.txt

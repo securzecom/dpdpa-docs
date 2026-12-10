@@ -1,0 +1,7 @@
+# UPI payment address (SPII)
+# SHOULD MATCH
+rahulsharma@oksbi
+9876543210@ybl
+# SHOULD NOT MATCH
+rahul@x
+rahulsharma

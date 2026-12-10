@@ -1,0 +1,8 @@
+# Prescription or medication (SPII)
+# SHOULD MATCH
+500 mg
+10 ml
+2.5 mcg
+# SHOULD NOT MATCH
+5000
+mg

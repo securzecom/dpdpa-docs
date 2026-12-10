@@ -1,0 +1,5 @@
+# Person photograph (PII)
+# SHOULD MATCH
+data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAA
+# SHOULD NOT MATCH
+data:image/png;base64,SHORT

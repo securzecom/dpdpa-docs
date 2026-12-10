@@ -1,0 +1,9 @@
+# Heart rate result (SPII)
+# SHOULD MATCH
+72 bpm
+68 beats/min
+110 bpm
+72 beats per minute
+# SHOULD NOT MATCH
+500 bpm
+72
