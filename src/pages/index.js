@@ -27,12 +27,12 @@ function OfficialBoardBanner() {
           The official website of the <strong>Data Protection Board of India</strong> is now live
           <span className={styles.disclaimerSep} aria-hidden="true"> &mdash; </span>
           <a
-            href="https://dpi.gov.in"
+            href="https://dpbi.gov.in"
             target="_blank"
             rel="noopener noreferrer"
             className={styles.disclaimerLink}
           >
-            dpi.gov.in
+            dpbi.gov.in
             <svg className={styles.externalIcon} width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
               <path d="M7 17L17 7M17 7H8M17 7V16" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/>
             </svg>
